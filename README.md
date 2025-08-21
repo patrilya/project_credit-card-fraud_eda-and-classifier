@@ -1,0 +1,1 @@
+I use a dataset with credit card transactions. Some transactions are fraudulent. First, I do some EDA to find a transaction's features associated with fraud. Then, I train a classifier that tells whether a given transaction is fraudulent.
